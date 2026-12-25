@@ -8,7 +8,7 @@ from typing import Sequence
 from google import genai
 from google.genai import types
 
-DEFAULT_MODEL = "gemini-4-neon"
+DEFAULT_MODEL = "gemini-4-hydrogen"
 
 FOCUS_PROMPTS = {
     "Full Executive Audit": (
