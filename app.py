@@ -139,7 +139,7 @@ def main() -> None:
         )
         model_name = st.selectbox(
             "Gemini Model",
-            options=["gemini-3.5-flash", "gemini-3.5-pro", "gemini-3.0-flash"],
+            options=["gemini-4-neon", "gemini-4-hydrogen", "gemini-3.8-flash"],
             index=0 if DEFAULT_MODEL == "gemini-2.5-flash" else 0,
         )
         currency_symbol = st.selectbox("Currency", ["₹", "$", "€", "£"], index=0)
